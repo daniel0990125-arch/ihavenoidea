@@ -10,14 +10,19 @@ config_version=5
 
 [application]
 
-config/name="ihavenoidea"
-config/features=PackedStringArray("4.6", "Forward Plus")
+config/name="compute_shader_template"
+config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
+
+[display]
+
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[dotnet]
+
+project/assembly_name="compute_shader_template"
 
 [physics]
 
 3d/physics_engine="Jolt Physics"
-
-[rendering]
-
-rendering_device/driver.windows="d3d12"

@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://327oo1h16g0g"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y2q3n"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_4xowi"]
+
+[sub_resource type="Environment" id="Environment_4xowi"]
+ambient_light_source = 1
+reflected_light_source = 1
+
+[node name="Node3D" type="Node3D" unique_id=127606953]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1222007726]
+transform = Transform3D(1, 0, 0, 0, 0.9631766, -0.26886964, 0, 0.26886964, 0.9631766, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_y2q3n")
+mesh = SubResource("BoxMesh_4xowi")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=2014357922]
+transform = Transform3D(1, 0, 0, 0, 0.7443116, 0.66783255, 0, -0.66783255, 0.7443116, 0, 1.323, 1.528)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1981572795]
+light_energy = 0.077
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=407543133]
+environment = SubResource("Environment_4xowi")

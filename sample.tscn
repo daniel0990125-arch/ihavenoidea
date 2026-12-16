@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://cbpl6qduqycoe"]
+
+[ext_resource type="Script" uid="uid://cwkyo0q8digkj" path="res://main.gd" id="1_uledb"]
+[ext_resource type="Script" uid="uid://dobcsbeim2q17" path="res://adder.gd" id="2_yimkj"]
+
+[node name="sample" type="Node" unique_id=1488449397]
+script = ExtResource("1_uledb")
+
+[node name="Adder" type="Node2D" parent="." unique_id=1693619477]
+script = ExtResource("2_yimkj")
+add_number = 5.0
+metadata/_custom_type_script = "uid://dobcsbeim2q17"
+
+[node name="Control" type="CanvasLayer" parent="." unique_id=398566035]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=1105350268]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/VBoxContainer" unique_id=399190594]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.1
+
+[node name="cpu_but" type="Button" parent="Control/VBoxContainer/HBoxContainer" unique_id=1186424650]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "CPU"
+
+[node name="gpu_but" type="Button" parent="Control/VBoxContainer/HBoxContainer" unique_id=1755616881]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "GPU"
+
+[node name="examine_but" type="Button" parent="Control/VBoxContainer/HBoxContainer" unique_id=270071241]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "examine"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Control/VBoxContainer" unique_id=1651419005]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control/VBoxContainer/HBoxContainer2" unique_id=1901464662]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.6
+theme_override_font_sizes/font_size = 48
+text = "BEGIN"
+vertical_alignment = 1
+text_overrun_behavior = 5
+
+[node name="timer" type="Label" parent="Control/VBoxContainer/HBoxContainer2" unique_id=1365374123]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.4
+theme_override_font_sizes/font_size = 48
+text = "TIME"
+vertical_alignment = 1
+text_overrun_behavior = 5
+
+[node name="progress" type="Label" parent="Control/VBoxContainer/HBoxContainer2" unique_id=1980936401]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.4
+theme_override_font_sizes/font_size = 48
+text = "PROGRESS"
+vertical_alignment = 1
+text_overrun_behavior = 5
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Control/VBoxContainer" unique_id=6634334]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.9
+bbcode_enabled = true
+scroll_following = true
+
+[node name="debug" type="Sprite2D" parent="." unique_id=250452671]
+texture_filter = 1
+position = Vector2(100, 0)
+scale = Vector2(0.1, 0.1)
+centered = false

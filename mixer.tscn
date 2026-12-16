@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dc0yo4w7gij7g"]
+
+[ext_resource type="Script" uid="uid://rtf2dws8qghr" path="res://mixer.gd" id="1_vnmg7"]
+
+[node name="Node2D" type="Node2D" unique_id=1345283580]
+script = ExtResource("1_vnmg7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=789046923]
+position = Vector2(50, 50)
+centered = false
+
+[node name="Button" type="Button" parent="." unique_id=1343260123]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "button"
+
+[connection signal="pressed" from="Button" to="." method="a"]
