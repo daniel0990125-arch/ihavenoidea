@@ -1,0 +1,4 @@
+res://README.md
+res://main.tscn
+res://scripts/compute_runner.gd
+res://scripts/output_view.gd
